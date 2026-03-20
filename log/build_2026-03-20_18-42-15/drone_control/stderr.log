@@ -1,0 +1,15 @@
+[01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/FuzzyPID_t.cpp:[m[K In member function ‘[01m[Kvoid FuzzyPID::[01;32m[Kmoc[m[K(const float*, const unsigned int*, const unsigned int*)[m[K’:
+[01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/FuzzyPID_t.cpp:292:11:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Knumerator_count[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+  292 |     float [01;35m[Knumerator_count[m[K[fuzzy_output_num];
+      |           [01;35m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/FuzzyPID_t.cpp:[m[K In member function ‘[01m[Kvoid FuzzyPID::[01;32m[Kfuzzy_control[m[K(float, float)[m[K’:
+[01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/FuzzyPID_t.cpp:415:11:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kjoint_membership[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+  415 |     float [01;35m[Kjoint_membership[m[K[count[0] * count[1]];
+      |           [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/OffboardControl_t.cpp:[m[K In member function ‘[01m[Kbool OffboardControl::[01;32m[KDoshot[m[K(int, bool&)[m[K’:
+[01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/OffboardControl_t.cpp:385:34:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kshot_count[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  385 | bool OffboardControl::Doshot([01;35m[Kint shot_count[m[K, bool &shot_flag) {
+      |                              [01;35m[K~~~~^~~~~~~~~~[m[K
+[01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/OffboardControl_t.cpp:385:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kshot_flag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  385 | bool OffboardControl::Doshot(int shot_count, [01;35m[Kbool &shot_flag[m[K) {
+      |                                              [01;35m[K~~~~~~^~~~~~~~~[m[K

@@ -1,0 +1,106 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-0b0627f5106c8aba23f7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "drone_control",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Gps_Test_Node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Gps_Test_Node-730c2d6a85e1ef85e845.json",
+					"name" : "Gps_Test_Node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "drone_control_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-drone_control_uninstall-996e07b479c4cbecd560.json",
+					"name" : "drone_control_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "frame_transforms_t::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-frame_transforms_t-83bcdc6ce8f8edf6cf65.json",
+					"name" : "frame_transforms_t",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gps_status::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gps_status-42fb5b346768b8627d5f.json",
+					"name" : "gps_status",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pose_subscriber_t::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pose_subscriber_t-c07e3ea9e96a721a1ce5.json",
+					"name" : "pose_subscriber_t",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-aa68caa81971e44bf6bf.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/limile/DroneCompetition/build/drone_control",
+		"source" : "/home/limile/DroneCompetition/src/drone_control"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

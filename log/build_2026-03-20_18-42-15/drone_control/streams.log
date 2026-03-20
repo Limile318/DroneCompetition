@@ -1,0 +1,150 @@
+[0.008s] Invoking command in '/home/limile/DroneCompetition/build/drone_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/limile/DroneCompetition/src/drone_control -DCMAKE_INSTALL_PREFIX=/home/limile/DroneCompetition/install/drone_control
+[0.050s] -- The C compiler identification is GNU 13.3.0
+[0.088s] -- The CXX compiler identification is GNU 13.3.0
+[0.102s] -- Detecting C compiler ABI info
+[0.176s] -- Detecting C compiler ABI info - done
+[0.181s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.181s] -- Detecting C compile features
+[0.181s] -- Detecting C compile features - done
+[0.189s] -- Detecting CXX compiler ABI info
+[0.272s] -- Detecting CXX compiler ABI info - done
+[0.277s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.277s] -- Detecting CXX compile features
+[0.278s] -- Detecting CXX compile features - done
+[0.281s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.364s] -- Found Python3: /home/limile/anaconda3/bin/python3 (found version "3.13.5") found components: Interpreter 
+[0.452s] -- Found builtin_interfaces: 2.0.2 (/opt/ros/jazzy/share/builtin_interfaces/cmake)
+[0.488s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.500s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.514s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.528s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.542s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[0.550s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.552s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.576s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.603s] -- Found geographic_msgs: 1.0.6 (/opt/ros/jazzy/share/geographic_msgs/cmake)
+[0.631s] -- Found mavros_msgs: 2.10.1 (/home/limile/ros2_ws/install/mavros_msgs/share/mavros_msgs/cmake)
+[0.724s] -- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.747s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.750s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.835s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.855s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.876s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.939s] -- Found rclpy: 7.1.4 (/opt/ros/jazzy/share/rclpy/cmake)
+[0.942s] -- Found tf2_ros: 0.36.12 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[1.046s] -- Found trajectory_msgs: 5.3.6 (/opt/ros/jazzy/share/trajectory_msgs/cmake)
+[1.063s] -- Found vision_msgs: 4.1.1 (/opt/ros/jazzy/share/vision_msgs/cmake)
+[1.078s] -- Found visualization_msgs: 5.3.6 (/opt/ros/jazzy/share/visualization_msgs/cmake)
+[1.102s] -- Found OpenCV: /usr/local (found version "4.13.0") 
+[1.105s] -- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)
+[1.167s] -- Found Curses: /usr/lib/x86_64-linux-gnu/libcurses.so  
+[1.182s] -- PAL Statistics support enabled
+[1.194s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.275s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.277s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.278s] -- Configured cppcheck include dirs: /home/limile/DroneCompetition/src/drone_control/include;/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t;$<BUILD_INTERFACE:/home/limile/DroneCompetition/src/drone_control/include/drone_control>
+[1.278s] -- Configured cppcheck exclude dirs and/or files: 
+[1.280s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.280s] -- Configured cpplint exclude dirs and/or files: 
+[1.281s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.281s] -- Configured 'flake8' exclude dirs and/or files: 
+[1.281s] -- Added test 'lint_cmake' to check CMake code style
+[1.282s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.284s] -- Added test 'uncrustify' to check C / C++ code style
+[1.284s] -- Configured uncrustify additional arguments: 
+[1.285s] -- Added test 'xmllint' to check XML markup files
+[1.286s] -- Configuring done (1.3s)
+[1.306s] -- Generating done (0.0s)
+[1.311s] -- Build files have been written to: /home/limile/DroneCompetition/build/drone_control
+[1.321s] Invoked command in '/home/limile/DroneCompetition/build/drone_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/limile/DroneCompetition/src/drone_control -DCMAKE_INSTALL_PREFIX=/home/limile/DroneCompetition/install/drone_control
+[1.322s] Invoking command in '/home/limile/DroneCompetition/build/drone_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/limile/DroneCompetition/build/drone_control -- -j32 -l32
+[1.374s] [  5%] [32mBuilding CXX object CMakeFiles/frame_transforms_t.dir/src/lib/frame_transforms_t.cpp.o[0m
+[1.374s] [ 21%] [32mBuilding CXX object CMakeFiles/pose_subscriber_t.dir/src/listeners_t/pose_subscriber_t.cpp.o[0m
+[1.374s] [ 21%] [32mBuilding CXX object CMakeFiles/gps_status.dir/src/listeners_t/GpsStatus_listeners.cpp.o[0m
+[1.374s] [ 31%] [32mBuilding CXX object CMakeFiles/Gps_Test_Node.dir/src/offboard_control_t/OffboardControl_Base_t.cpp.o[0m
+[1.374s] [ 36%] [32mBuilding CXX object CMakeFiles/Gps_Test_Node.dir/src/offboard_control_t/FuzzyPID_t.cpp.o[0m
+[1.374s] [ 36%] [32mBuilding CXX object CMakeFiles/Gps_Test_Node.dir/src/offboard_control_t/Motros_t.cpp.o[0m
+[1.374s] [ 36%] [32mBuilding CXX object CMakeFiles/Gps_Test_Node.dir/src/offboard_control_t/AutoTune_t.cpp.o[0m
+[1.374s] [ 47%] [32mBuilding CXX object CMakeFiles/Gps_Test_Node.dir/src/offboard_control_t/InertialNav_t.cpp.o[0m
+[1.374s] [ 47%] [32mBuilding CXX object CMakeFiles/Gps_Test_Node.dir/src/offboard_control_t/PosControl_t.cpp.o[0m
+[1.374s] [ 52%] [32mBuilding CXX object CMakeFiles/Gps_Test_Node.dir/src/offboard_control_t/PID_t.cpp.o[0m
+[1.374s] [ 57%] [32mBuilding CXX object CMakeFiles/Gps_Test_Node.dir/src/offboard_control_t/OffboardControl_t.cpp.o[0m
+[1.375s] [ 63%] [32mBuilding CXX object CMakeFiles/Gps_Test_Node.dir/src/offboard_control_t/TrajectoryGenerator_t.cpp.o[0m
+[1.375s] [ 73%] [32mBuilding CXX object CMakeFiles/Gps_Test_Node.dir/src/offboard_control_t/main.cpp.o[0m
+[1.375s] [ 73%] [32mBuilding CXX object CMakeFiles/Gps_Test_Node.dir/src/offboard_control_t/StateMachine_t.cpp.o[0m
+[1.375s] [ 78%] [32mBuilding CXX object CMakeFiles/Gps_Test_Node.dir/src/offboard_control_t/math_t.cpp.o[0m
+[1.651s] [01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/FuzzyPID_t.cpp:[m[K In member function ‘[01m[Kvoid FuzzyPID::[01;32m[Kmoc[m[K(const float*, const unsigned int*, const unsigned int*)[m[K’:
+[1.651s] [01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/FuzzyPID_t.cpp:292:11:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Knumerator_count[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+[1.651s]   292 |     float [01;35m[Knumerator_count[m[K[fuzzy_output_num];
+[1.651s]       |           [01;35m[K^~~~~~~~~~~~~~~[m[K
+[1.651s] [01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/FuzzyPID_t.cpp:[m[K In member function ‘[01m[Kvoid FuzzyPID::[01;32m[Kfuzzy_control[m[K(float, float)[m[K’:
+[1.651s] [01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/FuzzyPID_t.cpp:415:11:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kjoint_membership[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+[1.651s]   415 |     float [01;35m[Kjoint_membership[m[K[count[0] * count[1]];
+[1.651s]       |           [01;35m[K^~~~~~~~~~~~~~~~[m[K
+[4.690s] [01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/OffboardControl_t.cpp:[m[K In member function ‘[01m[Kbool OffboardControl::[01;32m[KDoshot[m[K(int, bool&)[m[K’:
+[4.690s] [01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/OffboardControl_t.cpp:385:34:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kshot_count[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.690s]   385 | bool OffboardControl::Doshot([01;35m[Kint shot_count[m[K, bool &shot_flag) {
+[4.690s]       |                              [01;35m[K~~~~^~~~~~~~~~[m[K
+[4.690s] [01m[K/home/limile/DroneCompetition/src/drone_control/src/offboard_control_t/OffboardControl_t.cpp:385:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kshot_flag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[4.690s]   385 | bool OffboardControl::Doshot(int shot_count, [01;35m[Kbool &shot_flag[m[K) {
+[4.690s]       |                                              [01;35m[K~~~~~~^~~~~~~~~[m[K
+[6.355s] [ 84%] [32m[1mLinking CXX shared library libframe_transforms_t.so[0m
+[6.507s] [ 84%] Built target frame_transforms_t
+[6.955s] [ 89%] [32m[1mLinking CXX executable pose_subscriber_t[0m
+[7.181s] [ 89%] Built target pose_subscriber_t
+[7.681s] [ 94%] [32m[1mLinking CXX executable gps_status[0m
+[8.014s] [ 94%] Built target gps_status
+[21.529s] [100%] [32m[1mLinking CXX executable Gps_Test_Node[0m
+[22.595s] [100%] Built target Gps_Test_Node
+[22.605s] Invoked command in '/home/limile/DroneCompetition/build/drone_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/limile/DroneCompetition/build/drone_control -- -j32 -l32
+[22.613s] Invoking command in '/home/limile/DroneCompetition/build/drone_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/limile/DroneCompetition/build/drone_control
+[22.620s] -- Install configuration: ""
+[22.620s] -- Installing: /home/limile/DroneCompetition/install/drone_control/lib/drone_control/pose_subscriber_t
+[22.623s] -- Set non-toolchain portion of runtime path of "/home/limile/DroneCompetition/install/drone_control/lib/drone_control/pose_subscriber_t" to ""
+[22.623s] -- Installing: /home/limile/DroneCompetition/install/drone_control/lib/drone_control/Gps_Test_Node
+[22.642s] -- Set non-toolchain portion of runtime path of "/home/limile/DroneCompetition/install/drone_control/lib/drone_control/Gps_Test_Node" to ""
+[22.642s] -- Installing: /home/limile/DroneCompetition/install/drone_control/lib/drone_control/gps_status
+[22.645s] -- Set non-toolchain portion of runtime path of "/home/limile/DroneCompetition/install/drone_control/lib/drone_control/gps_status" to ""
+[22.645s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/environment/library_path.sh
+[22.645s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/environment/library_path.dsv
+[22.645s] -- Installing: /home/limile/DroneCompetition/install/drone_control/include/drone_control
+[22.645s] -- Installing: /home/limile/DroneCompetition/install/drone_control/include/drone_control/frame_transforms_t.h
+[22.645s] -- Installing: /home/limile/DroneCompetition/install/drone_control/lib/libframe_transforms_t.so
+[22.648s] -- Set non-toolchain portion of runtime path of "/home/limile/DroneCompetition/install/drone_control/lib/libframe_transforms_t.so" to ""
+[22.648s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control//launch
+[22.648s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control//launch/vehicle_local_position_demo.launch.py
+[22.648s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control//launch/sensor_combined_listener.launch.py
+[22.648s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control//launch/offboard_control_launch_t.yaml
+[22.648s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control//test
+[22.648s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control//test/test_output.py
+[22.648s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control//test/test_input.py
+[22.648s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control//test/pipeline_io_test.py
+[22.648s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control//test/__init__.py
+[22.648s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/config
+[22.648s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/config/pos_config.yaml
+[22.648s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/config/land_config.yaml
+[22.648s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/config/can_config.yaml
+[22.649s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/config/OffboardControl.yaml
+[22.649s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/config/camera.yaml
+[22.649s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/ament_index/resource_index/package_run_dependencies/drone_control
+[22.649s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/ament_index/resource_index/parent_prefix_path/drone_control
+[22.649s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/environment/ament_prefix_path.sh
+[22.649s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/environment/ament_prefix_path.dsv
+[22.649s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/environment/path.sh
+[22.649s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/environment/path.dsv
+[22.649s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/local_setup.bash
+[22.649s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/local_setup.sh
+[22.649s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/local_setup.zsh
+[22.650s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/local_setup.dsv
+[22.650s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/package.dsv
+[22.650s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/ament_index/resource_index/packages/drone_control
+[22.650s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/cmake/export_frame_transformsExport.cmake
+[22.650s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/cmake/export_frame_transformsExport-noconfig.cmake
+[22.650s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/cmake/ament_cmake_export_dependencies-extras.cmake
+[22.650s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/cmake/ament_cmake_export_targets-extras.cmake
+[22.650s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/cmake/ament_cmake_export_include_directories-extras.cmake
+[22.650s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/cmake/ament_cmake_export_libraries-extras.cmake
+[22.650s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/cmake/drone_controlConfig.cmake
+[22.650s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/cmake/drone_controlConfig-version.cmake
+[22.651s] -- Installing: /home/limile/DroneCompetition/install/drone_control/share/drone_control/package.xml
+[22.652s] Invoked command in '/home/limile/DroneCompetition/build/drone_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/limile/DroneCompetition/build/drone_control
